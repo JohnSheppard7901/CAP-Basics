@@ -1,0 +1,4 @@
+ID,firstName,lastName,email,phone,creditCardNo,createdAt,createdBy,modifiedAt,modifiedBy
+1001,Jack,O'Neill,jack.oneill@sgc.mil,+1-719-555-001,1234567890123456,,,,
+1002,Samantha,Carter,sam.carter@sgc.mil,+1-719-555-002,1234567890123457,,,,
+1003,Daniel,Jackson,daniel.jackson@sgc.mil,+1-719-555-003,1234567890123458,,,,
